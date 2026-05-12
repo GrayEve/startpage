@@ -1,0 +1,105 @@
+html,body {
+background-color: rgb(128, 123, 158);
+margin: 0;
+padding: 6px;
+height: 100%;
+width: 100%;
+}
+
+input {
+ background-color: #11111b;
+ padding: 0 1em;
+ border-style: solid;
+ border-width: 2px;
+ border-color: whitesmoke;
+ border-radius: 14px;
+ display: inline-block;
+ color: white;
+ margin: 0 auto;
+ width: 400px;
+ height: 40px;
+ position: fixed;
+ inset: 30%;
+ translate: 5% 250%;
+}
+
+#img1 {
+height: 100px;
+background: linear-gradient(rgb(128, 123, 158), rgb(128, 123, 158)) padding-box,
+linear-gradient(#e78284, #ea999c) border-box;
+border-radius: 12px;
+border: 4px solid transparent;
+padding: 6px;
+margin: 12px;
+width: 100px;
+position: fixed;
+top: 42%;
+bottom: 60%;
+right: 30%;
+left: 54%;
+}
+
+#img2 {
+height: 100px;
+background: linear-gradient(rgb(128, 123, 158), rgb(128, 123, 158)) padding-box,
+linear-gradient(#179299, #04a5e5);
+border: 4px solid transparent;
+border-radius: 12px;
+padding: 6px;
+margin: 12px;
+width: 100px;
+position: fixed;
+top: 42%;
+bottom: 60%;
+right: 36%;
+left: 60%;
+}
+
+#img3 {
+height: 100px;
+background: linear-gradient(rgb(128, 123, 158), rgb(128, 123, 158)) padding-box,
+linear-gradient(#cba6f7, #f5c2e7) border-box;
+border-radius: 12px;
+border: 4px solid transparent;
+padding: 6px;
+margin: 12px;
+width: 100px;
+position: fixed;
+top: 42%;
+bottom: 60%;
+right: 40%;
+left: 48%;
+}
+
+#img4 {
+height: 100px;
+background: linear-gradient(rgb(128, 123, 158), rgb(128, 123, 158))padding-box,
+linear-gradient(to right, rgb(230, 69, 83), rgb(231, 130, 132)) border-box;
+border-radius: 12px;
+border: 4px solid transparent;
+padding: 6px;
+margin: 12px;
+width: 100px;
+position: fixed;
+top:  42%;
+bottom: 60%;
+right: 25%;
+left: 36%;
+}  
+
+#img5 {
+height: 100px;
+background: linear-gradient(rgb(128, 123, 158), rgb(128, 123, 158)) padding-box,
+linear-gradient(#ef9f76, #e5c890) border-box;
+border: 4px solid transparent;
+border-radius: 12px;
+padding: 6px;
+margin: 12px;
+width: 100px;
+position: fixed;
+top:  42%;
+bottom: 60%;
+right: 32%;
+left: 42%;
+}   
+
