@@ -107,9 +107,14 @@ left: 42%;
 height: 100px;
 background-color: aliceblue;
 border: 4px;
-border-radius: 6px;
+border-color: #11111b;
+border-radius: 4%;
 padding: 4px;
 margin: 12px;
-width: fit-content;
-position: center;
+width: 215px;
+position: fixed;
+top: 60%;
+bottom: 12%;
+right: 30%;
+left: 47%;
 }
