@@ -103,3 +103,13 @@ right: 32%;
 left: 42%;
 }   
 
+#section1 {
+height: 100px;
+background-color: aliceblue;
+border: 4px;
+border-radius: 6px;
+padding: 4px;
+margin: 12px;
+width: fit-content;
+position: center;
+}
